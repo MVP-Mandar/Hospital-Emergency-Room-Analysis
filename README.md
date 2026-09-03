@@ -1,4 +1,4 @@
-# 🏥 hospital-emergency-room-analytics-dashboard
+# 🏥 Hospital-Emergency-Room-Analytics-Dashboard
 
 An interactive **Hospital Emergency Room Analytics Dashboard** built using Power BI to analyze patient visits, admissions, wait times, referrals, demographics, and patient satisfaction.
 
