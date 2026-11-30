@@ -54,15 +54,15 @@ The dashboard demonstrates how raw patient data can be transformed into an inter
 
 ### 1. Monthly View
 
-![Hospital ER Monthly Dashboard](Monthly View.png)
+![Hospital ER Monthly Dashboard](MonthlyView.png)
 
 ### 2. Consolidated View
 
-![Hospital ER Consolidated Dashboard](Consolidated View.png)
+![Hospital ER Consolidated Dashboard](ConsolidatedView.png)
 
 ### 3. Patient Details
 
-![Hospital ER Patient Details Dashboard](Patient Details.png)
+![Hospital ER Patient Details Dashboard](PatientDetails.png)
 
 ## 📚 Skills Demonstrated
 
