@@ -50,6 +50,20 @@ The dashboard demonstrates how raw patient data can be transformed into an inter
 * Patient demographics
 * Areas where patient experience may be improved
 
+## 📑 Dashboard Pages
+
+### 1. Monthly View
+
+![Hospital ER Monthly Dashboard](Monthly View.png)
+
+### 2. Consolidated View
+
+![Hospital ER Consolidated Dashboard](Consolidated View.png)
+
+### 3. Patient Details
+
+![Hospital ER Patient Details Dashboard](Patient Details.png)
+
 ## 📚 Skills Demonstrated
 
 * Data Cleaning
